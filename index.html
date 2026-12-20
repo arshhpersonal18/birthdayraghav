@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Happy Birthday Raghav 🎀</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎀</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Quicksand:wght@400;500;600;700&family=Caveat:wght@500;600;700&family=Patrick+Hand&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="bg-wash"></div>
+<div class="bg-pattern"></div>
+<div class="stickers" aria-hidden="true"></div>
+
+<div id="app">
+
+  <!-- ══════════ SLIDE 1 — OPEN WITH CARE ══════════ -->
+  <section class="slide active" id="slide-1">
+    <div class="slide-inner">
+      <div class="gift-stage">
+        <div class="sparkle s1">✨</div>
+        <div class="sparkle s2">⭐</div>
+        <div class="sparkle s3">💫</div>
+        <div class="gift" id="gift">
+          <div class="gift-lid">
+            <div class="gift-bow">
+              <span class="loop left"></span>
+              <span class="loop right"></span>
+              <span class="knot"></span>
+            </div>
+          </div>
+          <div class="gift-body">
+            <div class="gift-ribbon-v"></div>
+            <div class="gift-heart">💗</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="intro-lines" id="introLines">
+        <p class="intro-line" data-step="0">HEY YOU!</p>
+        <p class="intro-line" data-step="1">Something special has arrived for you…</p>
+        <p class="intro-line" data-step="2">OPEN WITH CARE.</p>
+        <p class="intro-line" data-step="3">Handle with care, lots of love inside. ❤️</p>
+      </div>
+
+      <div class="loader" id="loader">
+        <div class="loader-track"><div class="loader-fill" id="loaderFill"></div></div>
+        <p class="loader-msg" id="loaderMsg">Loading happiness…</p>
+        <div class="loader-hearts">💗 💗 💗</div>
+      </div>
+
+      <div class="intro-final" id="introFinal">
+        <h1 class="bubble-title big">YOUR SPECIAL DAY<br />IS FINALLY HERE!</h1>
+        <p class="soft-text">A little corner of the internet, wrapped just for you.</p>
+        <button class="btn btn-primary" id="unwrapBtn">UNWRAP YOUR SURPRISE 🎁</button>
+      </div>
+
+      <button class="skip-link" id="skipIntro">skip the suspense →</button>
+    </div>
+  </section>
+
+  <!-- ══════════ SLIDE 2 — BOX OF MEMORIES ══════════ -->
+  <section class="slide" id="slide-2">
+    <div class="slide-inner">
+      <h2 class="bubble-title">Some moments deserve<br />to be remembered forever…</h2>
+      <p class="soft-text sub">And here are a few of ours.</p>
+
+      <!-- Swap any placeholder with: <div class="polaroid-photo"><img src="photos/your-photo.jpg" alt=""></div> -->
+      <div class="polaroid-wall" id="polaroidWall">
+        <figure class="polaroid pop-in" data-i="0">
+          <div class="polaroid-photo"><span class="ph-emoji">📷</span><span class="ph-label">photo 1</span></div>
+          <figcaption>the beginning of the chaos</figcaption>
+        </figure>
+        <figure class="polaroid pop-in" data-i="1">
+          <div class="polaroid-photo"><span class="ph-emoji">🌸</span><span class="ph-label">photo 2</span></div>
+          <figcaption>that one random day</figcaption>
+        </figure>
+        <figure class="polaroid pop-in" data-i="2">
+          <div class="polaroid-photo"><span class="ph-emoji">😂</span><span class="ph-label">photo 3</span></div>
+          <figcaption>laughing at nothing</figcaption>
+        </figure>
+        <figure class="polaroid pop-in" data-i="3">
+          <div class="polaroid-photo"><span class="ph-emoji">🎈</span><span class="ph-label">photo 4</span></div>
+          <figcaption>core memory unlocked</figcaption>
+        </figure>
+        <figure class="polaroid pop-in" data-i="4">
+          <div class="polaroid-photo"><span class="ph-emoji">🌷</span><span class="ph-label">photo 5</span></div>
+          <figcaption>zero context needed</figcaption>
+        </figure>
+        <figure class="polaroid pop-in" data-i="5">
+          <div class="polaroid-photo"><span class="ph-emoji">⭐</span><span class="ph-label">photo 6</span></div>
+          <figcaption>us being us</figcaption>
+        </figure>
+      </div>
+
+      <div class="memories-close" id="memoriesClose">
+        <p class="soft-text wide">
+          Different moments, random conversations, countless memories and a
+          friendship that I’m genuinely grateful for.
+        </p>
+        <button class="btn btn-primary" data-next="3">THERE’S MORE →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ SLIDE 3 — 50 REASONS ══════════ -->
+  <section class="slide" id="slide-3">
+    <div class="slide-inner">
+      <h2 class="bubble-title">50 LITTLE REASONS<br />WHY YOU’RE SPECIAL.</h2>
+      <p class="soft-text sub">Because sometimes, people deserve to know how much they mean to others.</p>
+      <p class="tap-hint" id="reasonHint">tap every card 💗 <span id="reasonCount">0 / 50</span></p>
+
+      <div class="reason-grid" id="reasonGrid"></div>
+
+      <div class="reasons-close" id="reasonsClose">
+        <h3 class="bubble-title small">AND HONESTLY, I COULD HAVE WRITTEN 100 MORE.</h3>
+        <button class="btn btn-primary" data-next="4">NEXT SURPRISE →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ SLIDE 4 — LITTLE CHALLENGE ══════════ -->
+  <section class="slide" id="slide-4">
+    <div class="slide-inner">
+      <h2 class="bubble-title">WAITTT! NOT SO FAST!</h2>
+      <p class="soft-text sub">
+        Before moving ahead, you have to complete a little challenge.<br />
+        Let’s see how well you know Tejaswini!
+      </p>
+
+      <div class="quiz-card glass" id="quizCard">
+        <div class="quiz-top">
+          <span class="quiz-step" id="quizStep">Question 1 of 4</span>
+          <span class="quiz-hearts" id="quizHearts">💗🤍🤍🤍</span>
+        </div>
+        <div class="progress-track"><div class="progress-fill" id="quizProgress"></div></div>
+
+        <h3 class="quiz-question" id="quizQuestion">What is Tejaswini’s favourite colour?</h3>
+        <div class="quiz-options" id="quizOptions"></div>
+        <p class="quiz-feedback" id="quizFeedback"></p>
+      </div>
+
+      <div class="quiz-done" id="quizDone">
+        <h3 class="bubble-title small">WAIT… YOU ACTUALLY KNOW ME!</h3>
+        <p class="soft-text">ALL QUESTIONS COMPLETED SUCCESSFULLY. 🔓</p>
+        <button class="btn btn-primary" data-next="5">UNLOCK YOUR SECRET MESSAGES 💌</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ SLIDE 5 — SECRET MESSAGES ══════════ -->
+  <section class="slide" id="slide-5">
+    <div class="slide-inner">
+      <h2 class="bubble-title">YOU’RE NOT THE ONLY ONE<br />WHO HAS SOMETHING TO SAY…</h2>
+      <p class="soft-text sub">Some special people have left you a little something.</p>
+
+      <div class="envelope-grid" id="envelopeGrid"></div>
+
+      <div class="letter-view" id="letterView">
+        <div class="letter-paper glass">
+          <button class="letter-back" id="letterBack">← back to all letters</button>
+          <p class="letter-from" id="letterFrom"></p>
+          <div class="letter-body" id="letterBody"></div>
+        </div>
+      </div>
+
+      <div class="letters-next" id="lettersNext">
+        <button class="btn btn-primary" data-next="6">THERE’S ONE MORE LETTER →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ SLIDE 6 — FROM TEJASWINI ══════════ -->
+  <section class="slide" id="slide-6">
+    <div class="slide-inner">
+      <h2 class="bubble-title">AND NOW….</h2>
+      <p class="soft-text sub">Okay, this one’s a little different.</p>
+
+      <article class="hand-letter" id="tejLetter">
+        <div class="tape"></div>
+        <p>Heyyy!!</p>
+        <p>First of all, HAPPIEST BIRTHDAYYYYY!! ❤️</p>
+        <p>I’m genuinely so glad to have you in my life. Thank you for tolerating all my nakhre, my mood swings, my endless talks and all the unnecessary drama I bring along. 😭 I really appreciate the way you care for me, make me feel special, pamper me, give me gifts and remember all those little things. Honestly, it’s not even about the gifts, it’s the thought and effort behind every little gesture that makes me so happy. I notice and cherish all of it, even the smallest things you do for me.</p>
+        <p>I hope you know how much you mean to me and how grateful I am for you. I hope you achieve everything you dream of, stay happy and never lose that beautiful side of yours. I wish we keep making countless memories, annoying each other and sharing all our random little moments. Stay the same, keep smiling and never forget how special you are. Love you loads!! ❤️</p>
+        <p>Thank you for being such a lovely person and for being YOU.</p>
+        <p>And please, for once, don’t let your birthday make you too emotional. Enjoy your day, eat lots of cake and remember that you deserve to be celebrated.</p>
+        <p>Once again, the happiest birthday to you!!</p>
+        <p>Stay happy, stay blessed, keep shining and never forget how special you are.</p>
+        <p class="sign">WITH LOTS AND LOTS OF LOVE,<br />YOUR LOVE,<br /><span class="sign-name">TEJASWINI ❤️</span></p>
+        <p class="letter-foot">“Some things are better said from the heart.”</p>
+      </article>
+
+      <button class="btn btn-primary" data-next="7">ONE LAST THING… 🎂</button>
+    </div>
+  </section>
+
+  <!-- ══════════ SLIDE 7 — GRAND FINALE ══════════ -->
+  <section class="slide" id="slide-7">
+    <div class="stars" id="stars" aria-hidden="true"></div>
+    <div class="balloons" id="balloons" aria-hidden="true"></div>
+
+    <div class="slide-inner finale-inner">
+      <div class="cake-wrap" id="cakeWrap" title="tap the cake to blow the candles">
+        <div class="cake">
+          <div class="candles">
+            <div class="candle"><span class="flame"></span></div>
+            <div class="candle"><span class="flame"></span></div>
+            <div class="candle"><span class="flame"></span></div>
+          </div>
+          <div class="cake-top"></div>
+          <div class="cake-mid"></div>
+          <div class="cake-bottom"></div>
+          <div class="cake-plate"></div>
+        </div>
+        <p class="cake-hint" id="cakeHint">tap the cake &amp; make a wish ✨</p>
+      </div>
+
+      <h2 class="bubble-title huge">HAPPIEST BIRTHDAYYYYY!!</h2>
+      <h3 class="bubble-title small">IT’S YOUR DAY, SO MAKE THE MOST OF IT!</h3>
+
+      <div class="finale-text glass">
+        <p>May this year bring you happiness, success, unforgettable memories, endless laughter and everything you’ve been wishing for.</p>
+        <p>Keep growing, keep smiling and keep being the amazing person you are.</p>
+      </div>
+
+      <div class="finale-sign">
+        <p class="bubble-title small">THIS LITTLE WEBSITE WAS MADE WITH A LOT OF LOVE, JUST FOR YOU.</p>
+        <p class="soft-text">HOPE YOU LOVED YOUR SURPRISE!</p>
+        <p class="love-line">WITH LOTS OF LOVE ❤️</p>
+        <p class="from-line">— TEJASWINI</p>
+      </div>
+
+      <div class="finale-buttons">
+        <button class="btn btn-ghost" id="oneLastThing">psst… one last thing 💌</button>
+        <button class="btn btn-primary" id="replayBtn">REPLAY YOUR SURPRISE ↻</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ SLIDE 8 — ARSH TEASER ══════════ -->
+  <section class="slide" id="slide-8">
+    <div class="slide-inner">
+      <div class="drama-card glass">
+        <div class="drama-sticker">😤</div>
+        <h2 class="bubble-title">Woaahhhh, saw everyone’s messages and got so much love…</h2>
+        <p class="drama-line">but you forgot me??</p>
+        <p class="drama-line loud">How dare you!</p>
+        <button class="btn btn-primary reveal-btn" id="revealBtn">REVEAL</button>
+        <p class="soft-text tiny">(okay fine, I made you a whole website. press it.)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ SLIDE 9 — ARSH'S NOTE ══════════ -->
+  <section class="slide" id="slide-9">
+    <div class="slide-inner">
+      <div class="arsh-stickers" aria-hidden="true">🎀 ✨ 🧸 💗 🎈</div>
+      <h2 class="bubble-title huge">Happy Birthday Raghav!</h2>
+      <p class="soft-text sub">It’s me, Arsh — the person who made this whole website for you.</p>
+
+      <div class="note-card" id="noteCard" role="button" tabindex="0" aria-label="Tap to reveal Arsh's note">
+        <div class="note-peek">Here is my note for you…</div>
+        <div class="note-full">
+          <p>Its ur birthday boi! I hope this will be the best birthday of ur life.</p>
+          <p>When u will get successful in life… don’t u dare forget me and those pointless laughs we had together.</p>
+          <p class="note-love">But from the bottom of my Heart…<br /><span>LOVE YOU TWIN</span></p>
+          <p class="note-sign">— Arsh 💗</p>
+        </div>
+        <div class="note-tap" id="noteTap">tap to open the note</div>
+      </div>
+
+      <div class="arsh-end">
+        <p class="soft-text">Now go eat cake. You’ve earned it, birthday boi. 🎂</p>
+        <button class="btn btn-primary" id="replayBtn2">REPLAY YOUR SURPRISE ↻</button>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<canvas id="fx"></canvas>
+<button class="sound-toggle" id="soundToggle" aria-label="toggle sound">🔊</button>
+
+<script src="script.js"></script>
+</body>
+</html>
